@@ -343,7 +343,7 @@ ondewo_release: spc ## Release with credentials from devops-accounts (DEVOPS_ACC
 		accounts="${DEVOPS_ACCOUNT_DIR}"; \
 	else \
 		rm -rf ${DEVOPS_ACCOUNT_GIT}; \
-		git clone --quiet --depth 1 git@bitbucket.org:ondewo/${DEVOPS_ACCOUNT_GIT}.git ${DEVOPS_ACCOUNT_GIT}; \
+		git clone --quiet --depth 1 git@ssh.bitbucket.org:ondewo/${DEVOPS_ACCOUNT_GIT}.git ${DEVOPS_ACCOUNT_GIT}; \
 		accounts=${DEVOPS_ACCOUNT_GIT}; \
 	fi; \
 	$(WRITE_CREDENTIALS); \
